@@ -12,3 +12,16 @@ Por último, se implementó un historial donde se pude ver las jugadas pasadas, 
 `this.last.setPrev(this.last);`
 
 Aquí se agrega un elemento al final de la lista, en este caso, se agrega una carta nueva al mazo del jugador, al momento de tomar una carta.
+
+**Lista doblemente enlazada**
+
+` public void printL(){`
+
+        `Node tmp = this.head;`
+        `while (tmp != null){`
+            `System.out.print("<"+tmp.getData().getType()+">");`
+           ` tmp = tmp.getNext();
+        }`
+`}`
+
+Con este código se consigue ver el contenido en la lista, con sus respectivos datos.
