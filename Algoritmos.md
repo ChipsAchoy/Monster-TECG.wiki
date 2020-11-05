@@ -10,27 +10,15 @@ Este patrón se utiliza para asegurar que las clases tengan una instancia única
 
 En este patrón, se provee una única superclase abstracta para poder derivar diferentes clases con el fin de utilizarlas de forma equivalente. Este patrón se utilizó a la hora de procesar los turnos, ya que al ser tantos tipos de cartas distintos fue necesario simplificar la estructura de estas clases y la forma en la que se invocaban sus métodos.
 
-`/**
- * Implementación de un factory method que permite heredar a otros facades
- * @author Anthony Chaves
- */
-public abstract class FacadePerformer {
+`public abstract class FacadePerformer {
     protected Card card;
     
-    /**
-     * Muestra la carta y actualiza los turnos
-     * @param card carta a procesar
-     */
     public void showCard(Card card){
         this.card = card;
         PlayerManager.getInstance().setTurns(1);
         System.out.println("Tipo"+card.getType()+"Dmg"+card.getDmg());
     }
     
-    /**
-     * Método abstracto que realiza cambios en el jugador
-     * @param dmg daño de la carta
-     */
     public abstract void makeChanges(int dmg);
 }`
 
