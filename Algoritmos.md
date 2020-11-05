@@ -10,7 +10,8 @@ Este patrón se utiliza para asegurar que las clases tengan una instancia única
 
 En este patrón, se provee una única superclase abstracta para poder derivar diferentes clases con el fin de utilizarlas de forma equivalente. Este patrón se utilizó a la hora de procesar los turnos, ya que al ser tantos tipos de cartas distintos fue necesario simplificar la estructura de estas clases y la forma en la que se invocaban sus métodos.
 
-`public abstract class FacadePerformer {
+`
+public abstract class FacadePerformer {
     protected Card card;
     
     public void showCard(Card card){
@@ -20,7 +21,8 @@ En este patrón, se provee una única superclase abstracta para poder derivar di
     }
     
     public abstract void makeChanges(int dmg);
-}`
+}
+`
 
 
 De este método se derivan clases particulares que definen el método abstracto "makeChanges", el cual realiza los efectos de cada carta al jugador. Para explicar la forma en la que estas clases específicas acceden a los datos del jugador es necesario explicar el siguiente patrón.
