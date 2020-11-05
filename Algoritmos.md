@@ -21,7 +21,8 @@ En este patrón, se provee una única superclase abstracta para poder derivar di
     
     public abstract void makeChanges(int dmg);
 }
-`
+
+
 De este método se derivan clases particulares que definen el método abstracto "makeChanges", el cual realiza los efectos de cada carta al jugador. Para explicar la forma en la que estas clases específicas acceden a los datos del jugador es necesario explicar el siguiente patrón.
 
 **Facade Performer**
