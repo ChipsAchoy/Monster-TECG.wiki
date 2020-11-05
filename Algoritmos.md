@@ -27,9 +27,24 @@ En este patrón, se provee una única superclase abstracta para poder derivar di
 
 De este método se derivan clases particulares que definen el método abstracto "makeChanges", el cual realiza los efectos de cada carta al jugador. Para explicar la forma en la que estas clases específicas acceden a los datos del jugador es necesario explicar el siguiente patrón.
 
-**Facade Performer**
+**Facade method**
 
-Con este patrón se procesan los datos del jugador (vida, maná, número de cartas, etc.) para ejecutar los efectos de las cartas en estos stats, por si recibe daño, o si se cura, dependiendo de las cartas utilizadas en el juego, en ese momento.
+La combinación de los dos patrones anteriores en una estructura funcional requiere de un patrón que permita realizar distintas operaciones de forma centralizada, permitiendo así, que las llamadas en niveles superiores sean más simples. Por esto, se decidió utilizar el patrón Facade, de forma que en los métodos "makeChanges" de cada una de las clases sincroniza las actualizaciones específicas que generen los efectos de cada carta en el jugador, por lo que se accede a la instancia del Singleton.
+
+    @Override
+    public void makeChanges(int dmg) {
+        PlayerManager pm = PlayerManager.getInstance();
+        if (pm.getHealth() > 500){
+            pm.updateHealth(pm.getHealth()/5);
+        }else{
+            if (pm.getHealth() +(pm.getHealth()/10) >= 1000){
+                pm.setHealth(1000);
+            }
+            else{
+                pm.updateHealth(-(pm.getHealth()/10));
+            }
+        }
+    } 
 
 
 **Clase Cartas**
