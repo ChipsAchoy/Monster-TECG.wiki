@@ -49,17 +49,11 @@ La combinación de los dos patrones anteriores en una estructura funcional requi
 
 **Clase Cartas (Card)**
 
-En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSon utilizando Jackson. A continuación se detallan algunas cartas:
+En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSon utilizando Jackson. 
 
-![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Minions/Minion1.png)
+**Flujo del programa**
 
-Esta carta de minion tiene una única función: Al jugarse daña al rival con la cantidad indicada en la carta. Esto aplica para todas las cartas de minions, reducen el maná y dañan al enemigo.
-
-![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Breaker.png)
-
-Esta carta, a diferencia de los minions, es un truco, con una complejidad mayor. Además de asegurarse de que el coste de maná sea menor al maná disponible, también debe obtener los datos de la vida del rival y dañar o curar al enemigo (o sea, si reduce la variable de vida o si la aumenta), conforme la vida que tenga el rival en ese momento.
-
-
+Una vez explicados los patrones de diseño, es posible explicar la lógica que sigue el programa. Este inicia definiendo el cliente y su interfaz, cuando se entra en el modo de host o se decide conectar a otro usuario, se abre la interfaz de juego y se define la instancia para el jugador.
 
 
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/Diagrama%20de%20clases.png)
