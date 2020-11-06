@@ -29,7 +29,7 @@ De este método se derivan clases particulares que definen el método abstracto 
 
 **Facade method**
 
-La combinación de los dos patrones anteriores en una estructura funcional requiere de un patrón que permita realizar distintas operaciones de forma centralizada, permitiendo así, que las llamadas en niveles superiores sean más simples. Por esto, se decidió utilizar el patrón Facade, de forma que en los métodos "makeChanges" de cada una de las clases sincroniza las actualizaciones específicas que generen los efectos de cada carta en el jugador, por lo que se accede a la instancia del Singleton.
+La combinación de los dos patrones anteriores en una estructura funcional requiere de un patrón que permita realizar distintas operaciones de forma centralizada, permitiendo así, que las llamadas en niveles superiores sean más simples. Por esto, se decidió utilizar el patrón Facade, de forma que en los métodos "makeChanges" de cada una de las clases sincroniza las actualizaciones específicas que generen los efectos de cada carta en el jugador, por lo que se accede a la instancia del Singleton. Se puede observar el ejemplo de la forma en la que se procesa la carta de breaker:
 
     @Override
     public void makeChanges(int dmg) {
@@ -47,7 +47,7 @@ La combinación de los dos patrones anteriores en una estructura funcional requi
     } 
 
 
-**Clase Cartas**
+**Clase Cartas (Card)**
 
 En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSon utilizando Jackson. A continuación se detallan algunas cartas:
 
@@ -58,6 +58,7 @@ Esta carta de minion tiene una única función: Al jugarse daña al rival con la
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Breaker.png)
 
 Esta carta, a diferencia de los minions, es un truco, con una complejidad mayor. Además de asegurarse de que el coste de maná sea menor al maná disponible, también debe obtener los datos de la vida del rival y dañar o curar al enemigo (o sea, si reduce la variable de vida o si la aumenta), conforme la vida que tenga el rival en ese momento.
+
 
 
 
