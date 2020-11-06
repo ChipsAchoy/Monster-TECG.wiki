@@ -32,11 +32,13 @@ Estas cartas tienen como objetivo infligir un efecto en el jugador contrario o e
 
 ### **Trucos**
 
-Estas cartas son las más poderosas del juego, ya que tienen la posibilidad de darle vuelta a una partida o bien acabar con el oponente en 2 turnos.
+Estas cartas son las más poderosas del juego, ya que tienen la posibilidad de darle vuelta a una partida o bien acabar con el oponente en 2 turnos. La mayoría de estas cartas tienen un condicional de la vida o el maná del rival, lo cual agrega un poco de estrategia de si jugarlas ahora o después.
 
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Mix.png)
-![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Mix.png)
-![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Mix.png)
-![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Mix.png)
+![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Breaker.png)
+![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Bleed.png)
+![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Magic.png)
+![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Delete.png)
+![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/ManaCounter.png)
 
 En las otras páginas de esta Wiki se encuentran los detalles de implementación de los patrones de diseño, datos abstractos, algoritmos y demás estrategias utilizadas para programar este juego.
