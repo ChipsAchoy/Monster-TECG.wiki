@@ -49,11 +49,12 @@ La combinación de los dos patrones anteriores en una estructura funcional requi
 
 **Clase Cartas (Card)**
 
-En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSon utilizando Jackson. 
+En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSON utilizando Jackson. 
 
-**Flujo del programa**
+## Flujo del programa
 
-Una vez explicados los patrones de diseño, es posible explicar la lógica que sigue el programa. Este inicia definiendo el cliente y su interfaz, cuando se entra en el modo de host o se decide conectar a otro usuario, se abre la interfaz de juego y se define la instancia para el jugador.
+Una vez explicados los patrones de diseño, es posible explicar la lógica que sigue el programa. Este inicia definiendo el cliente y su interfaz, cuando se entra en el modo de host o se decide conectar a un usuario, se abre la interfaz de juego y se define la instancia para el jugador. Paralelamente, se define de forma aleatoria un mazo para esta partida, leyendo los archivos .json que contiene las cartas de cada tipo, y se toman 4 de estas para la mano inicial del jugador. Si es el turno del jugador, este elige su carta (o elige saltar el turno) y esta se envía por medio del socket definido anteriormente. Cuando una carta llega al otro jugador, esta se procesa con el método facade correspondiente, el cual se invoca de la misma forma para todas las cartas gracias al template method, para después repetir este ciclo hasta que alguno de los dos jugadores pierda.
+La forma en la que las clases se comunican para dar este flujo como resultado se explica en el siguiente diagrama de clases:
 
 
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/Diagrama%20de%20clases.png)
