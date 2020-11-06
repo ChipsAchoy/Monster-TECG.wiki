@@ -47,7 +47,7 @@ La combinación de los dos patrones anteriores en una estructura funcional requi
     } 
 
 
-**Clase Cartas (Card)**
+**Clase de cartas (Card)**
 
 En esta clase se implementan las cartas con sus respectivo tipo, daño, coste de maná e imagen a utilizar. Estas cartas funcionan como el dato asociado al nodo (detallado de mejor forma en la sección de estructuras). Además esta clase funciona como referencia para enviar paquetes JSON utilizando Jackson. 
 
