@@ -41,4 +41,4 @@ Estas cartas son las más poderosas del juego, ya que tienen la posibilidad de d
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/Delete.png)
 ![](https://github.com/ChipsAchoy/Monster-TECG/blob/main/MonsterTECG/cartas/Trucos/ManaCounter.png)
 
-En las otras páginas de esta Wiki se encuentran los detalles de implementación de los patrones de diseño, datos abstractos, algoritmos y demás estrategias utilizadas para programar este juego.
+En las otras páginas de esta Wiki se encuentran los detalles de implementación de los patrones de diseño, datos abstractos, algoritmos y demás estrategias utilizadas para programar este juego. El manejo del proyecto utilizando Azure DevOps se puede observar en: https://dev.azure.com/ChipsAchoy/Monster%20TECG
